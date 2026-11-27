@@ -42,7 +42,7 @@
       "British Parliamentary Elections since 1900",
       "life and works of Maurice Durufle",
       "Manhattan Project",
-      "the Life and Films of Stanley Kubrick"
+      "the life and films of Stanley Kubrick"
     ]
   },
   {
@@ -55,10 +55,10 @@
     "raw_string": "This programme's specialist subjects are: Plays of William Shakespeare, Recordings of the Beatles 1962-1970, History and Genealogy of European Royalty since 1700, History of Lancashire County Cricket Club.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Plays of William Shakespeare",
-      "Recordings of the Beatles 1962-1970",
-      "History and Genealogy of European Royalty since 1700",
-      "History of Lancashire County Cricket Club"
+      "plays of William Shakespeare",
+      "recordings of the Beatles 1962-1970",
+      "history and genealogy of European Royalty since 1700",
+      "history of Lancashire County Cricket Club"
     ]
   },
   {
@@ -71,9 +71,9 @@
     "raw_string": "This programme's specialist subjects are: History of Victorian Britain 1837-1901, Deep Purple, LIfe and Times of Winston Churchill, Golden Age of Science Fiction.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "History of Victorian Britain 1837-1901",
+      "history of Victorian Britain 1837-1901",
       "Deep Purple",
-      "Life and Times of Winston Churchill",
+      "life and times of Winston Churchill",
       "Golden Age of Science Fiction"
     ]
   },
@@ -391,10 +391,10 @@
     "raw_string": "This programme's specialist subjects are: History of the European Union; Susan Coolidge's What Katy Did novels; TV series Star Trek: The Next Generation; History Of Manchester United Football Club.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "History of the European Union",
+      "history of the European Union",
       "Susan Coolidge's What Katy Did novels",
       "TV series Star Trek: The Next Generation",
-      "History Of Manchester United Football Club"
+      "history of Manchester United Football Club"
     ]
   },
   {
@@ -407,9 +407,9 @@
     "raw_string": "This programme's specialist subjects are: History of Essex County Cricket Club; British Tank Development from 1915; Life and Music of Sir Paul McCartney; British Mammals.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "History of Essex County Cricket Club",
+      "history of Essex County Cricket Club",
       "British Tank Development from 1915",
-      "Life and Music of Sir Paul McCartney",
+      "life and music of Sir Paul McCartney",
       "British Mammals"
     ]
   },
@@ -441,7 +441,7 @@
     "specialist_subjects": [
       "The Department of Guadeloupe and Its Dependencies",
       "The Moody Blues",
-      "Life and Work of Mary Anning of Lyme Regis",
+      "life and work of Mary Anning of Lyme Regis",
       "Aircraft Carriers from 1912"
     ]
   },
@@ -552,9 +552,9 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Hercule Poirot novels",
-      "Novel and Film adaptations of Dracula",
-      "The Battle of Britain",
-      "Life and Music of Buddy Holly"
+      "novel and film adaptations of Dracula",
+      "the Battle of Britain",
+      "life and music of Buddy Holly"
     ]
   },
   {
@@ -567,8 +567,8 @@
     "raw_string": "This programme's specialist subjects are: Life and Music of Cole Porter, Life and Career the Duke of Wellington, Babylon 5 TV Series 1 and 2, Life and Works of Ansel Adams.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Life and Music of Cole Porter",
-      "Life and Career the Duke of Wellington",
+      "life and music of Cole Porter",
+      "life and career the Duke of Wellington",
       "Babylon 5 TV Series 1 and 2",
       "life and works of Ansel Adams"
     ]
@@ -585,8 +585,8 @@
     "specialist_subjects": [
       "Victorian Britain",
       "British Pop Music the 1950s",
-      "The Journeys of St Paul from the Book of Acts",
-      "Films of Sergio Leone"
+      "the journeys of St Paul from the Book of Acts",
+      "films of Sergio Leone"
     ]
   },
   {
@@ -678,10 +678,10 @@
     "raw_string": "This week's specialist subjects are: Life and Reign of King Charles II; Conservative Government of John Major 1992-1997; Life and Work of Albert Einstein; The Hitchhiker's Guide to the Galaxy Radio Series and Books.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Life and Reign of King Charles II",
+      "life and reign of King Charles II",
       "Conservative Government of John Major 1992-1997",
-      "Life and Work of Albert Einstein",
-      "The Hitchhiker's Guide to the Galaxy Radio Series and Books"
+      "life and work of Albert Einstein",
+      "The Hitchhiker's Guide to the Galaxy Radio series and books"
     ]
   },
   {
@@ -761,8 +761,8 @@
       "American Presidents of the 20th Century",
       "FA Cup finals since 1970",
       "Homer's Iliad",
-      "British Pop Music of the 1960s",
-      "Life and Reign of Queen Elizabeth I",
+      "British Pop music of the 1960s",
+      "life and reign of Queen Elizabeth I",
       "English Test Cricket since 1877"
     ]
   },
@@ -817,7 +817,7 @@
       "life and works of Benjamin Britten",
       "Aircraft of World War I",
       "life and works of Sylvia Plath",
-      "Travels of Michael Palin"
+      "travels of Michael Palin"
     ]
   },
   {
@@ -830,8 +830,8 @@
     "raw_string": "Specialist subjects are: The Presocratics, Life and Films of Judy Garland, the Royal Air Force 1939-1945 and the Beatles.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The Presocratics",
-      "Life and Films of Judy Garland",
+      "the Presocratics",
+      "life and films of Judy Garland",
       "the Royal Air Force 1939-1945",
       "the Beatles"
     ]
@@ -846,9 +846,9 @@
     "raw_string": "Specialist subjects are: The French Revolution 1789 - 1794, The Life and Novels of George Eliot, History of the World Chess Championship, Trumptonshire Trilogy.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The French Revolution 1789 - 1794",
-      "The Life and Novels of George Eliot",
-      "History of the World Chess Championship",
+      "the French Revolution 1789 - 1794",
+      "the life and novels of George Eliot",
+      "history of the World Chess Championship",
       "Trumptonshire Trilogy"
     ]
   },
@@ -862,7 +862,7 @@
     "raw_string": "Specialist subjects are: The age of the Welsh Princes 800 - 1283, the life and career of Elizabeth Fry, the Swallows and Amazons novels of Arthur Ransome, and orchestral film scores 1933-1980.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The age of the Welsh Princes 800 - 1283",
+      "the age of the Welsh Princes 800 - 1283",
       "the life and career of Elizabeth Fry",
       "the Swallows and Amazons novels of Arthur Ransome",
       "orchestral film scores 1933-1980"
@@ -911,7 +911,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the life and work of Dylan Thomas",
-      "The Old Testament",
+      "the Old Testament",
       "the films of Clint Eastwood",
       "the life and work of Guillaume Apollinaire"
     ]
@@ -958,7 +958,7 @@
     "raw_string": "Specialist subjects: The Franco-Prussian War 1870-1871, plays of Noel Coward, World Snooker Championships, JRR Tolkien.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The Franco-Prussian War 1870-1871",
+      "the Franco-Prussian War 1870-1871",
       "plays of Noel Coward",
       "World Snooker Championships",
       "JRR Tolkien"
@@ -978,7 +978,7 @@
       "the television series Dinnerladies",
       "life and work of TE Lawrence and literary associations of Yorkshire",
       "Lancashire",
-      "The Lake District"
+      "the Lake District"
     ]
   },
   {
@@ -991,9 +991,9 @@
     "raw_string": "Specialist subjects: The Harrier and other vertical take off and landing aircraft; Chequers; The Discworld novels of Terry Pratchett; The Who.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Harrier and other vertical take off and landing aircraft",
+      "the Harrier and other vertical take off and landing aircraft",
       "Chequers",
-      "The Discworld novels of Terry Pratchett",
+      "the Discworld novels of Terry Pratchett",
       "The Who"
     ]
   },
@@ -1087,9 +1087,9 @@
     "raw_string": "Specialist subjects include: Life and Work of Edward Hopper; 20th Century Parliamentary Scandals; Life and Work of Nancy Mitford.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "Life and Work of Edward Hopper",
+      "life and work of Edward Hopper",
       "20th Century Parliamentary Scandals",
-      "Life and Work of Nancy Mitford"
+      "life and work of Nancy Mitford"
     ]
   },
   {
@@ -1102,8 +1102,8 @@
     "raw_string": "Subjects include: Stage Plays of Tom Stoppard; Life and Reign of King Louis XI of France 1423 - 1483; TV series The Prisoner.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "Stage Plays of Tom Stoppard",
-      "Life and Reign of King Louis XI of France 1423 - 1483",
+      "stage plays of Tom Stoppard",
+      "life and reign of King Louis XI of France 1423 - 1483",
       "TV series The Prisoner"
     ]
   },
@@ -1117,7 +1117,7 @@
     "raw_string": "Topics include: The Life and Work of Sir Peter Scott; National Flags; Test Cricket since 1945; TV Series The Good Life.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The Life and Work of Sir Peter Scott",
+      "the life and work of Sir Peter Scott",
       "National Flags",
       "Test Cricket since 1945",
       "TV Series The Good Life"
@@ -1133,8 +1133,8 @@
     "raw_string": "Subjects are: Life and Work of Puccini; Novels of Sebastian Faulks; European Nobility in the 16th century; Dad's Army.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "Life and Work of Puccini",
-      "Novels of Sebastian Faulks",
+      "life and work of Puccini",
+      "novels of Sebastian Faulks",
       "European Nobility in the 16th century",
       "Dad's Army"
     ]
@@ -1261,10 +1261,10 @@
     "raw_string": "Subjects: The Life and Work of Niels Bohr; The 'Culture' Novels of Iain M Banks; The Life and Career of Warwick the Kingmaker; and The Life and Films of Barbara Stanwyck.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Life and Work of Niels Bohr",
-      "The 'Culture' Novels of Iain M Banks",
-      "The Life and Career of Warwick the Kingmaker",
-      "The Life and Films of Barbara Stanwyck"
+      "the life and work of Niels Bohr",
+      "the 'Culture' novels of Iain M Banks",
+      "the life and career of Warwick the Kingmaker",
+      "the life and films of Barbara Stanwyck"
     ]
   },
   {
@@ -1321,7 +1321,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Inspector Morse",
-      "the Operas of Giuseppe Verdi",
+      "the operas of Giuseppe Verdi",
       "Anne Boleyn",
       "locomotives of Sir Nigel Gresley"
     ]
@@ -1577,9 +1577,9 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Gerry Anderson's Thunderbirds",
-      "Life and Work of Hunter S Thompson",
-      "Life and Career of Kenneth Williams",
-      "History of the Academy Awards"
+      "life and work of Hunter S Thompson",
+      "life and career of Kenneth Williams",
+      "history of the Academy Awards"
     ]
   },
   {
@@ -1673,7 +1673,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the history of the Hammer films 1945-1983",
-      "The Little House series of novels by Laura Ingalls",
+      "the Little House series of novels by Laura Ingalls",
       "British motorcycle industry 1945-1985",
       "the Rolling Stones"
     ]
@@ -1850,10 +1850,10 @@
     "raw_string": "The subjects are: Life and Career of Sir Chris Bonington; The Hannibal Lecter Novels of Thomas Harris; Kett's Rebellion and the Life and Music of Tom Lehrer.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Life and Career of Sir Chris Bonington",
-      "The Hannibal Lecter Novels of Thomas Harris",
+      "life and career of Sir Chris Bonington",
+      "the Hannibal Lecter novels of Thomas Harris",
       "Kett's Rebellion",
-      "the Life and Music of Tom Lehrer"
+      "the life and music of Tom Lehrer"
     ]
   },
   {
@@ -1997,7 +1997,7 @@
       "the life and career of Frank Sinatra",
       "the Lord Peter Wimsey books by Dorothy L Sayers",
       "the life and career of Sergei Korolev",
-      "Polish History from 960 to 1696"
+      "Polish history from 960 to 1696"
     ]
   },
   {
@@ -2045,7 +2045,7 @@
       "Coronation St",
       "The Adventures of Asterix",
       "the life and career of Bob Dylan",
-      "the Ramage Novels of Dudley Pope"
+      "the Ramage novels of Dudley Pope"
     ]
   },
   {
@@ -2348,7 +2348,7 @@
     "raw_string": "Tonight's subjects are: The Life of Noor-Inayet Khan; Ferdinand Magellan; Edith Wharton and the Mod Movement in Britain.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Life of Noor-Inayet Khan",
+      "the life of Noor-Inayet Khan",
       "Ferdinand Magellan",
       "Edith Wharton",
       "the Mod Movement in Britain"
@@ -2366,8 +2366,8 @@
     "specialist_subjects": [
       "Late Stuart Age",
       "Steely Dan",
-      "the Spenser Novels of Robert Parker",
-      "the Life and Career of Joe Frazier"
+      "the Spenser novels of Robert Parker",
+      "the life and career of Joe Frazier"
     ]
   },
   {
@@ -2380,7 +2380,7 @@
     "raw_string": "Topics are The Challenger Novels of Arthur Conan-Doyle; Hector Berlioz; The Thatcher Governments and Bertolt Brecht.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Challenger Novels of Arthur Conan-Doyle",
+      "the Challenger novels of Arthur Conan-Doyle",
       "Hector Berlioz",
       "the Thatcher Governments",
       "Bertolt Brecht"
@@ -2413,7 +2413,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Topics tonight cover Stax Records",
-      "the Romney Marsh Novels of Monica Edwards",
+      "the Romney Marsh novels of Monica Edwards",
       "the Bismarck",
       "the Welsh Castles of Edward I"
     ]
@@ -2447,7 +2447,7 @@
       "the Harry Palmer Novels",
       "the folk singer Tom Paxton",
       "the Athenian Empire 479-404BC",
-      "the Life and Works of Richard Feynman"
+      "the life and works of Richard Feynman"
     ]
   },
   {
@@ -2460,10 +2460,10 @@
     "raw_string": "Subjects are The History of the Victoria Cross, Bobby Fischer, The Le Mans 24 Hour Race and The Life of Thomas Cochrane.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the History of the Victoria Cross",
+      "the history of the Victoria Cross",
       "Bobby Fischer",
       "the Le Mans 24 Hour Race",
-      "the Life of Thomas Cochrane"
+      "the life of Thomas Cochrane"
     ]
   },
   {
@@ -2540,7 +2540,7 @@
     "raw_string": "Subjects are The Ashes Series of 1902, AE Housman, British punk and the Trans-Siberian Railway.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Ashes Series of 1902",
+      "the Ashes series of 1902",
       "AE Housman",
       "British punk",
       "the Trans-Siberian Railway"
@@ -2575,7 +2575,7 @@
       "Marillion",
       "Klaus Fuchs",
       "the First Kashmir War",
-      "the Life and Poetry of Alexander Pushkin"
+      "the life and poetry of Alexander Pushkin"
     ]
   },
   {
@@ -2588,7 +2588,7 @@
     "raw_string": "Topics are The History of Chester Zoo, The Father Brown Stories, Edward Carson and Tony Hancock.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the History of Chester Zoo",
+      "the history of Chester Zoo",
       "the Father Brown Stories",
       "Edward Carson",
       "Tony Hancock"
@@ -2639,7 +2639,7 @@
       "Sidney Poitier",
       "British Trotskyism",
       "Number One Hit Singles",
-      "the Life and Career of Edie Sedgwick"
+      "the life and career of Edie Sedgwick"
     ]
   },
   {
@@ -2653,7 +2653,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Jackie Stewart",
-      "the Novels of Wendy Holden",
+      "the novels of Wendy Holden",
       "Honore de Balzac",
       "Kraftwerk"
     ]
@@ -3198,10 +3198,10 @@
     "raw_string": "The subjects are: The Lord Peter Wimsey Novels of Dorothy L Sayers; The Anglo-American War 1812-1815; Hindu Gods and Goddesses; The Life and Work of Cecil Sharp; and the TV Series The Wire.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Lord Peter Wimsey Novels of Dorothy L Sayers",
+      "the Lord Peter Wimsey novels of Dorothy L Sayers",
       "the Anglo-American War 1812-1815",
       "Hindu Gods and Goddesses",
-      "the Life and Work of Cecil Sharp",
+      "the life and work of Cecil Sharp",
       "the TV Series The Wire"
     ]
   },
@@ -3472,9 +3472,9 @@
     "raw_string": "Topics are: The Life and Works of Charles M Schulz; The 2nd Ranger Battalion in World War Two; The Plays of Tennessee Williams; and UK Prog Rock 1968-1978.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Life and Works of Charles M Schulz",
+      "the life and works of Charles M Schulz",
       "the 2nd Ranger Battalion in World War Two",
-      "the Plays of Tennessee Williams",
+      "the plays of Tennessee Williams",
       "UK Prog Rock 1968-1978"
     ]
   },
@@ -3600,10 +3600,10 @@
     "raw_string": "The subjects are: History of the SAS; Novels of Evelyn Waugh; Formula 1, 1960-1980; and Life and Films of Charlie Chaplin.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "History of the SAS",
-      "Novels of Evelyn Waugh",
+      "history of the SAS",
+      "novels of Evelyn Waugh",
       "Formula 1, 1960-1980",
-      "Life and Films of Charlie Chaplin"
+      "life and films of Charlie Chaplin"
     ]
   },
   {
@@ -3617,9 +3617,9 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the War Memoirs of Spike Milligan",
-      "the Life and Times of Mark Antony",
-      "the Life of Lillie Langtry",
-      "the History of the Henley Royal Regatta"
+      "the life and times of Mark Antony",
+      "the life of Lillie Langtry",
+      "the history of the Henley Royal Regatta"
     ]
   },
   {
@@ -3760,9 +3760,9 @@
     "raw_string": "Topics are: Brandon Family Novels of Peter Tinniswood, Orde Wingate and the Chindits, The Life and Career of Douglas Jardine and British Domestic Politics.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Brandon Family Novels of Peter Tinniswood",
+      "Brandon Family novels of Peter Tinniswood",
       "Orde Wingate and the Chindits",
-      "the Life and Career of Douglas Jardine",
+      "the life and career of Douglas Jardine",
       "British Domestic Politics"
     ]
   },
@@ -3877,8 +3877,8 @@
     "specialist_subjects": [
       "William Wilberforce",
       "David Byrne",
-      "Paintings in the National Gallery",
-      "the Life and Career of Frankie Howerd"
+      "paintings in the National Gallery",
+      "the life and career of Frankie Howerd"
     ]
   },
   {
@@ -3971,8 +3971,8 @@
     "raw_string": "Subjects are: The Life and Work of George Orwell, The Life of Sir Francis Walsingham, The West Wing and The Valley of the Kings.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Life and Work of George Orwell",
-      "the Life of Sir Francis Walsingham",
+      "the life and work of George Orwell",
+      "the life of Sir Francis Walsingham",
       "the West Wing",
       "the Valley of the Kings"
     ]
@@ -4181,7 +4181,7 @@
     "specialist_subjects": [
       "the sitcom Porridge",
       "Queen Victoria's family",
-      "the Golfing Stories of PG Wodehouse",
+      "the Golfing stories of PG Wodehouse",
       "the life and times of Eliza Lynch"
     ]
   },
@@ -4211,10 +4211,10 @@
     "raw_string": "The subjects are: the Life and Career of Peter Cook, French Impressionists 1863-1890, Haydn in England and the History of FC Barcelona.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Life and Career of Peter Cook",
+      "the life and career of Peter Cook",
       "French Impressionists 1863-1890",
       "Haydn in England",
-      "the History of FC Barcelona"
+      "the history of FC Barcelona"
     ]
   },
   {
@@ -4227,7 +4227,7 @@
     "raw_string": "The subjects are: the Life and Times of Harold Wilson, Eleanor of Aquitaine, the sitcom Seinfeld, and Ludvig van Beethoven.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "the Life and Times of Harold Wilson",
+      "the life and times of Harold Wilson",
       "Eleanor of Aquitaine",
       "the sitcom Seinfeld",
       "Ludvig van Beethoven"
@@ -4276,7 +4276,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the novels of Martin Amis",
-      "the Life of Lady Jane Grey",
+      "the life of Lady Jane Grey",
       "the Emperor Caligula",
       "British birds of prey",
       "rock band The Who"
@@ -4346,7 +4346,7 @@
       "Route 66",
       "Flanders and Swann",
       "the Italian national football team since 1978",
-      "the Ramage Novels of Dudley Pope",
+      "the Ramage novels of Dudley Pope",
       "British owls"
     ]
   },
@@ -4398,7 +4398,7 @@
       "the completed novels of Jane Austen",
       "the life and times of Elizabeth I",
       "Fawlty Towers",
-      "the Savoy Operas of Gilbert and Sullivan"
+      "the Savoy operas of Gilbert and Sullivan"
     ]
   },
   {
@@ -4413,7 +4413,7 @@
     "specialist_subjects": [
       "Billie Holiday",
       "Eddy Merckx",
-      "the Life and Work of Ludwig Wittgenstein",
+      "the life and work of Ludwig Wittgenstein",
       "William Gladstone"
     ]
   },
@@ -4572,7 +4572,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Steely Dan",
-      "the Mapp and Lucia Novels of EF Benson",
+      "the Mapp and Lucia novels of EF Benson",
       "the Boston Bruins since 1970",
       "Henry Mayhew's London Labour and London Poor"
     ]
@@ -4749,7 +4749,7 @@
     "specialist_subjects": [
       "Joy Division",
       "the Battle of the River Plate",
-      "Ashes Cricket Series since 1981",
+      "Ashes Cricket series since 1981",
       "the films of Tod Slaughter"
     ]
   },
@@ -4833,7 +4833,7 @@
       "the life and films of David Niven",
       "Edward III",
       "the Pixies",
-      "the Life of Giuseppe Garibaldi",
+      "the life of Giuseppe Garibaldi",
       "the Flashman novels of George MacDonald Fraser"
     ]
   },
@@ -4931,9 +4931,9 @@
     "raw_string": "Subjects are: the Feature Films of Peter Sellers, Orchids, the Life and Music of Paul Robeson and the Open Golf Championship 1960-2012.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "the Feature Films of Peter Sellers",
+      "the feature films of Peter Sellers",
       "Orchids",
-      "the Life and Music of Paul Robeson",
+      "the life and music of Paul Robeson",
       "the Open Golf Championship 1960-2012"
     ]
   },
@@ -5078,7 +5078,7 @@
       "Star Trek: The Original Series",
       "the Rugby Union World Cup",
       "the Fethering Mysteries of Simon Brett",
-      "the Life of Giordano Bruno"
+      "the life of Giordano Bruno"
     ]
   },
   {
@@ -5773,7 +5773,7 @@
     "specialist_subjects": [
       "Joy Division",
       "the Battle of the Somme",
-      "the Novels of EM Forster",
+      "the novels of EM Forster",
       "the Big Bang Theory"
     ]
   },
@@ -7902,7 +7902,7 @@
       "the films of The Marx Brothers",
       "the national parks of the USA",
       "Owain Glyndwr and his revolt",
-      "The Fortunes of War series by Olivia Manning",
+      "the Fortunes of War series by Olivia Manning",
       "Frank Matcham’s theatres",
       "the life and times of Mary Cassatt"
     ]
@@ -8192,7 +8192,7 @@
       "The Book of Mormon",
       "the fiction of Franz Kafka",
       "Durham County Cricket Club",
-      "The Lord of the Rings film trilogy"
+      "the Lord of the Rings film trilogy"
     ]
   },
   {
@@ -9281,7 +9281,7 @@
     "specialist_subjects": [
       "Grace Kelly",
       "the Cadfael novels",
-      "The Beatles' recording sessions"
+      "the Beatles' recording sessions"
     ]
   },
   {
@@ -9905,8 +9905,8 @@
     "raw_string": "The specialist subjects are The Poirot Novels of Agatha Christie, The Calvin and Hobbes Cartoons, Drake and Red Clydeside.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Poirot Novels of Agatha Christie",
-      "The Calvin and Hobbes Cartoons",
+      "the Poirot novels of Agatha Christie",
+      "the Calvin and Hobbes Cartoons",
       "Drake",
       "Red Clydeside"
     ]
@@ -10258,7 +10258,7 @@
       "the career of Arsène Wenger",
       "the comedies of Oscar Wilde",
       "Donny Osmond",
-      "The Godfather films"
+      "the Godfather films"
     ]
   },
   {
