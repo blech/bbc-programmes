@@ -138,10 +138,25 @@ def extract(prog):
     return None, None
 
 
+def append(path, rows):
+    """Add rows whose episode_pid isn't already in the hand-corrected file."""
+    existing = json.loads(path.read_text())
+    seen = {r["episode_pid"] for r in existing}
+    new = [r for r in rows if r["episode_pid"] not in seen]
+    if new:
+        path.write_text(json.dumps(existing + new, indent=2, ensure_ascii=False) + "\n")
+    for r in new:
+        print(f"added {r['episode_pid']} {r['series']} / {r['episode']}")
+    print(f"{len(new)} added, {len(existing)} already in {path}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-d", "--data", default="data", help="directory written by fetch.py")
     ap.add_argument("-o", "--out", default="subjects", help="output path stem (.json and .csv are added)")
+    ap.add_argument("--append", metavar="FILE",
+                    help="instead of writing --out, add episodes missing from this hand-corrected JSON "
+                         "file to its end; rows already in it are left untouched")
     args = ap.parse_args()
 
     data = Path(args.data)
@@ -178,6 +193,10 @@ def main():
         return (start[:10], r["position"] or 0, r["first_broadcast_date"] or "")
 
     rows.sort(key=order)
+
+    if args.append:
+        append(Path(args.append), rows)
+        return
 
     Path(args.out + ".json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
     with open(args.out + ".csv", "w", newline="") as f:
