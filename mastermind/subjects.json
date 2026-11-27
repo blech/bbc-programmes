@@ -2155,9 +2155,9 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the life and music of Herbert Howells",
-      "The Sopranos",
+      "the Sopranos",
       "the life and reign of Richard II",
-      "The Chandos novels by Dornford Yates"
+      "the Chandos novels by Dornford Yates"
     ]
   },
   {
@@ -2316,7 +2316,7 @@
     "raw_string": "Topics are: The writer Simon Raven; Newcastle United FC; Edward IV and Laurence Olivier.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The writer Simon Raven",
+      "the writer Simon Raven",
       "Newcastle United FC",
       "Edward IV",
       "Laurence Olivier"
@@ -2333,7 +2333,7 @@
     "source_field": "medium_synopsis",
     "specialist_subjects": [
       "Billy the Kid",
-      "The Great Western Railway",
+      "the Great Western Railway",
       "the short stories of Saki",
       "the films of John Carpenter"
     ]
@@ -2348,7 +2348,7 @@
     "raw_string": "Tonight's subjects are: The Life of Noor-Inayet Khan; Ferdinand Magellan; Edith Wharton and the Mod Movement in Britain.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Life of Noor-Inayet Khan",
+      "the Life of Noor-Inayet Khan",
       "Ferdinand Magellan",
       "Edith Wharton",
       "the Mod Movement in Britain"
@@ -2366,7 +2366,7 @@
     "specialist_subjects": [
       "Late Stuart Age",
       "Steely Dan",
-      "The Spenser Novels of Robert Parker",
+      "the Spenser Novels of Robert Parker",
       "the Life and Career of Joe Frazier"
     ]
   },
@@ -2380,9 +2380,9 @@
     "raw_string": "Topics are The Challenger Novels of Arthur Conan-Doyle; Hector Berlioz; The Thatcher Governments and Bertolt Brecht.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Challenger Novels of Arthur Conan-Doyle",
+      "the Challenger Novels of Arthur Conan-Doyle",
       "Hector Berlioz",
-      "The Thatcher Governments",
+      "the Thatcher Governments",
       "Bertolt Brecht"
     ]
   },
@@ -2398,7 +2398,7 @@
     "specialist_subjects": [
       "Grigoriy Rasputin",
       "West Coast Underground Comics",
-      "The Gospels of the New Testament",
+      "the Gospels of the New Testament",
       "West Indies Test Cricket"
     ]
   },
@@ -2413,9 +2413,9 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Topics tonight cover Stax Records",
-      "The Romney Marsh Novels of Monica Edwards",
-      "The Bismarck",
-      "The Welsh Castles of Edward I"
+      "the Romney Marsh Novels of Monica Edwards",
+      "the Bismarck",
+      "the Welsh Castles of Edward I"
     ]
   },
   {
@@ -2429,8 +2429,8 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "James Clerk Maxwell",
-      "The Mitford Girls",
-      "The Spanish Civil War",
+      "the Mitford Girls",
+      "the Spanish Civil War",
       "the baseball legend Ty Cobb"
     ]
   },
@@ -2444,9 +2444,9 @@
     "raw_string": "Subjects are The Harry Palmer Novels, the folk singer Tom Paxton, The Athenian Empire 479-404BC and the Life and Works of Richard Feynman.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Harry Palmer Novels",
+      "the Harry Palmer Novels",
       "the folk singer Tom Paxton",
-      "The Athenian Empire 479-404BC",
+      "the Athenian Empire 479-404BC",
       "the Life and Works of Richard Feynman"
     ]
   },
@@ -2460,10 +2460,10 @@
     "raw_string": "Subjects are The History of the Victoria Cross, Bobby Fischer, The Le Mans 24 Hour Race and The Life of Thomas Cochrane.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The History of the Victoria Cross",
+      "the History of the Victoria Cross",
       "Bobby Fischer",
-      "The Le Mans 24 Hour Race",
-      "The Life of Thomas Cochrane"
+      "the Le Mans 24 Hour Race",
+      "the Life of Thomas Cochrane"
     ]
   },
   {
@@ -2476,10 +2476,10 @@
     "raw_string": "Subjects are The Coventry Blitz, The Scottish Enlightenment, The Amelia Peabody Novels and The Merthyr Rising of 1831.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Coventry Blitz",
-      "The Scottish Enlightenment",
-      "The Amelia Peabody Novels",
-      "The Merthyr Rising of 1831"
+      "the Coventry Blitz",
+      "the Scottish Enlightenment",
+      "the Amelia Peabody Novels",
+      "the Merthyr Rising of 1831"
     ]
   },
   {
@@ -2493,7 +2493,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Ian Botham",
-      "The Munros of Scotland",
+      "the Munros of Scotland",
       "Tchaikovsky",
       "the James Bond Novels"
     ]
@@ -2540,7 +2540,7 @@
     "raw_string": "Subjects are The Ashes Series of 1902, AE Housman, British punk and the Trans-Siberian Railway.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Ashes Series of 1902",
+      "the Ashes Series of 1902",
       "AE Housman",
       "British punk",
       "the Trans-Siberian Railway"
@@ -2574,7 +2574,7 @@
     "specialist_subjects": [
       "Marillion",
       "Klaus Fuchs",
-      "The First Kashmir War",
+      "the First Kashmir War",
       "the Life and Poetry of Alexander Pushkin"
     ]
   },
@@ -2588,8 +2588,8 @@
     "raw_string": "Topics are The History of Chester Zoo, The Father Brown Stories, Edward Carson and Tony Hancock.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The History of Chester Zoo",
-      "The Father Brown Stories",
+      "the History of Chester Zoo",
+      "the Father Brown Stories",
       "Edward Carson",
       "Tony Hancock"
     ]
@@ -2620,8 +2620,8 @@
     "raw_string": "The subjects are: The Women of the Special Operations Executive; The Canterbury Tales; Henri Cartier-Bresson and Metallica.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Women of the Special Operations Executive",
-      "The Canterbury Tales",
+      "the Women of the Special Operations Executive",
+      "the Canterbury Tales",
       "Henri Cartier-Bresson",
       "Metallica"
     ]
@@ -2639,7 +2639,7 @@
       "Sidney Poitier",
       "British Trotskyism",
       "Number One Hit Singles",
-      "The Life and Career of Edie Sedgwick"
+      "the Life and Career of Edie Sedgwick"
     ]
   },
   {
@@ -2653,7 +2653,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Jackie Stewart",
-      "The Novels of Wendy Holden",
+      "the Novels of Wendy Holden",
       "Honore de Balzac",
       "Kraftwerk"
     ]
@@ -3198,10 +3198,10 @@
     "raw_string": "The subjects are: The Lord Peter Wimsey Novels of Dorothy L Sayers; The Anglo-American War 1812-1815; Hindu Gods and Goddesses; The Life and Work of Cecil Sharp; and the TV Series The Wire.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Lord Peter Wimsey Novels of Dorothy L Sayers",
-      "The Anglo-American War 1812-1815",
+      "the Lord Peter Wimsey Novels of Dorothy L Sayers",
+      "the Anglo-American War 1812-1815",
       "Hindu Gods and Goddesses",
-      "The Life and Work of Cecil Sharp",
+      "the Life and Work of Cecil Sharp",
       "the TV Series The Wire"
     ]
   },
@@ -3352,7 +3352,7 @@
       "King Michael of Romania",
       "the TV Series Arrested Development",
       "Roald Amundsen",
-      "The Mystery of Rennes-le-Chateau"
+      "the Mystery of Rennes-le-Chateau"
     ]
   },
   {
@@ -3472,9 +3472,9 @@
     "raw_string": "Topics are: The Life and Works of Charles M Schulz; The 2nd Ranger Battalion in World War Two; The Plays of Tennessee Williams; and UK Prog Rock 1968-1978.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Life and Works of Charles M Schulz",
-      "The 2nd Ranger Battalion in World War Two",
-      "The Plays of Tennessee Williams",
+      "the Life and Works of Charles M Schulz",
+      "the 2nd Ranger Battalion in World War Two",
+      "the Plays of Tennessee Williams",
       "UK Prog Rock 1968-1978"
     ]
   },
@@ -3507,7 +3507,7 @@
       "the Hannibal Lecter novels of Thomas Harris",
       "the history of Alcatraz",
       "the Carry On films",
-      "The Beatles"
+      "the Beatles"
     ]
   },
   {
@@ -3616,10 +3616,10 @@
     "raw_string": "Subjects in this edition are: The War Memoirs of Spike Milligan, The Life and Times of Mark Antony, The Life of Lillie Langtry and The History of the Henley Royal Regatta.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The War Memoirs of Spike Milligan",
-      "The Life and Times of Mark Antony",
-      "The Life of Lillie Langtry",
-      "The History of the Henley Royal Regatta"
+      "the War Memoirs of Spike Milligan",
+      "the Life and Times of Mark Antony",
+      "the Life of Lillie Langtry",
+      "the History of the Henley Royal Regatta"
     ]
   },
   {
@@ -3712,7 +3712,7 @@
     "raw_string": "Topics are: The Avengers and New Avengers TV series, the Romanov Dynasty, the history of the London Underground, and Scottish malt whiskies.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Avengers and New Avengers TV series",
+      "the Avengers and New Avengers TV series",
       "the Romanov Dynasty",
       "the history of the London Underground",
       "Scottish malt whiskies"
@@ -3762,7 +3762,7 @@
     "specialist_subjects": [
       "Brandon Family Novels of Peter Tinniswood",
       "Orde Wingate and the Chindits",
-      "The Life and Career of Douglas Jardine",
+      "the Life and Career of Douglas Jardine",
       "British Domestic Politics"
     ]
   },
@@ -3924,7 +3924,7 @@
     "source_field": "medium_synopsis",
     "specialist_subjects": [
       "Maximilian I",
-      "The Russian Revolution",
+      "the Russian Revolution",
       "Led Zeppelin",
       "British speedway 1945-1970"
     ]
@@ -3939,7 +3939,7 @@
     "raw_string": "Subjects are: The Richard Hannay novels of John Buchan; the Peak District; aircraft of World War II; Billboard no 1 singles, 1955-1994.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Richard Hannay novels of John Buchan",
+      "the Richard Hannay novels of John Buchan",
       "the Peak District",
       "aircraft of World War II",
       "Billboard no 1 singles, 1955-1994"
@@ -3971,10 +3971,10 @@
     "raw_string": "Subjects are: The Life and Work of George Orwell, The Life of Sir Francis Walsingham, The West Wing and The Valley of the Kings.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Life and Work of George Orwell",
-      "The Life of Sir Francis Walsingham",
-      "The West Wing",
-      "The Valley of the Kings"
+      "the Life and Work of George Orwell",
+      "the Life of Sir Francis Walsingham",
+      "the West Wing",
+      "the Valley of the Kings"
     ]
   },
   {
@@ -4019,7 +4019,7 @@
     "raw_string": "Subjects are The Archers from 1980 to the present day; the Apollo space programme; the history of China from 1919-1989; and the life and music of Nick Drake.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Archers from 1980 to the present day",
+      "the Archers from 1980 to the present day",
       "the Apollo space programme",
       "the history of China from 1919-1989",
       "the life and music of Nick Drake"
@@ -4148,7 +4148,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "the life and work of Thomas Jefferson Hogg",
-      "The Diggers",
+      "the Diggers",
       "the life and short stories of Raymond Carver",
       "Luton Town FC 1965 to present"
     ]
@@ -4413,7 +4413,7 @@
     "specialist_subjects": [
       "Billie Holiday",
       "Eddy Merckx",
-      "The Life and Work of Ludwig Wittgenstein",
+      "the Life and Work of Ludwig Wittgenstein",
       "William Gladstone"
     ]
   },
@@ -4429,7 +4429,7 @@
     "specialist_subjects": [
       "Radiohead",
       "the Sherlock Holmes stories of Sir Arthur Conan Doyle",
-      "The Goodies",
+      "the Goodies",
       "Michael Collins"
     ]
   },
@@ -4446,7 +4446,7 @@
       "Duran Duran",
       "Shakespeare's comedies",
       "the history of the Alpine Club",
-      "The Shipping Forecast"
+      "the Shipping Forecast"
     ]
   },
   {
@@ -4460,7 +4460,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Doctor Who, 1963 - 1989",
-      "The story of Moses in the King James Bible",
+      "the story of Moses in the King James Bible",
       "the history and geography of Arkansas",
       "Terry Venables"
     ]
@@ -4555,7 +4555,7 @@
     "raw_string": "Host John Humphrys asks questions on The Waltons, the Bernard Sampson novels of Len Deighton, Sir Nigel Gresley and Henry John Temple, 3rd Viscount Palmerston.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The Waltons",
+      "the Waltons",
       "the Bernard Sampson novels of Len Deighton",
       "Sir Nigel Gresley",
       "Henry John Temple, 3rd Viscount Palmerston"
@@ -4637,7 +4637,7 @@
     "specialist_subjects": [
       "the novels of William Golding",
       "the Soviet Union under Stalin 1924-1939",
-      "The KLF",
+      "the KLF",
       "When the Boat Comes In"
     ]
   },
@@ -4833,7 +4833,7 @@
       "the life and films of David Niven",
       "Edward III",
       "the Pixies",
-      "The Life of Giuseppe Garibaldi",
+      "the Life of Giuseppe Garibaldi",
       "the Flashman novels of George MacDonald Fraser"
     ]
   },
@@ -4886,7 +4886,7 @@
       "Abraham Lincoln",
       "the operas of Verdi",
       "the Paris Commune of 1871",
-      "The Roman Empire 284-476 AD"
+      "the Roman Empire 284-476 AD"
     ]
   },
   {
@@ -4997,7 +4997,7 @@
     "specialist_subjects": [
       "the life and career of Sebastian Coe",
       "the life and work of Eadweard Muybridge",
-      "The Byrds",
+      "the Byrds",
       "Violette Szabo GC"
     ]
   },
@@ -5091,7 +5091,7 @@
     "raw_string": "Topics are: The Pogues, military aircraft of the First World War, Sir Edward Carson and the novels of Jonathan Coe.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Pogues",
+      "the Pogues",
       "military aircraft of the First World War",
       "Sir Edward Carson",
       "the novels of Jonathan Coe"
@@ -5267,7 +5267,7 @@
     "raw_string": "Subjects are The Grateful Dead, the novels of Wilkie Collins, the history of Bedlam and the English Civil Wars.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "The Grateful Dead",
+      "the Grateful Dead",
       "the novels of Wilkie Collins",
       "the history of Bedlam",
       "the English Civil Wars"
@@ -5419,7 +5419,7 @@
     "raw_string": "Subjects in this heat are The Thick of It, Eric Clapton, British poetry and TE Lawrence.",
     "source_field": "medium_synopsis",
     "specialist_subjects": [
-      "The Thick of It",
+      "the Thick of It",
       "Eric Clapton",
       "British poetry",
       "TE Lawrence"
@@ -11219,8 +11219,8 @@
     "specialist_subjects": [
       "the boxer Muhammad Ali",
       "Homer’s Iliad",
-      "British",
-      "Irish world heritage sites and the songs of the American singer Dory Previn"
+      "British and Irish world heritage sites",
+      "the songs of the American singer Dory Previn"
     ]
   },
   {
