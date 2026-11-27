@@ -73,7 +73,7 @@
     "specialist_subjects": [
       "History of Victorian Britain 1837-1901",
       "Deep Purple",
-      "LIfe and Times of Winston Churchill",
+      "Life and Times of Winston Churchill",
       "Golden Age of Science Fiction"
     ]
   },
@@ -89,8 +89,8 @@
     "specialist_subjects": [
       "British history since 1945",
       "20th-century fashion",
-      "English",
-      "Scottish racecourses and the Academy Awards"
+      "English and Scottish racecourses",
+      "the Academy Awards"
     ]
   },
   {
@@ -217,8 +217,8 @@
     "specialist_subjects": [
       "the life and works of Charles Dickens",
       "the films of Vincente Minnelli",
-      "boys' comics",
-      "papers 1940-1960 and Buenos Aires"
+      "boys' comics and papers 1940-1960",
+      "Buenos Aires"
     ]
   },
   {
@@ -378,8 +378,7 @@
       "life and works of Wassily Kandinsky",
       "Anthony Powell's A Dance to the Music of Time novels",
       "IAAF World Outdoor Athletics Championships",
-      "David",
-      "the second King of Israel"
+      "David, the second King of Israel"
     ]
   },
   {
@@ -571,7 +570,7 @@
       "Life and Music of Cole Porter",
       "Life and Career the Duke of Wellington",
       "Babylon 5 TV Series 1 and 2",
-      "Life and Works of Ansel Adams"
+      "life and works of Ansel Adams"
     ]
   },
   {
@@ -600,8 +599,8 @@
     "raw_string": "This programme's specialist subjects are: Life and Works of Wilfred Owen, Life and Works of Ludwig Wittgenstein, Unicorns and Alexander the Great.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Life and Works of Wilfred Owen",
-      "Life and Works of Ludwig Wittgenstein",
+      "life and works of Wilfred Owen",
+      "life and works of Ludwig Wittgenstein",
       "Unicorns",
       "Alexander the Great"
     ]
@@ -815,9 +814,9 @@
     "raw_string": "Specialist subjects are: Life and Works of Benjamin Britten, Aircraft of World War I, Life and Works of Sylvia Plath, Travels of Michael Palin.",
     "source_field": "long_synopsis",
     "specialist_subjects": [
-      "Life and Works of Benjamin Britten",
+      "life and works of Benjamin Britten",
       "Aircraft of World War I",
-      "Life and Works of Sylvia Plath",
+      "life and works of Sylvia Plath",
       "Travels of Michael Palin"
     ]
   },
@@ -1659,8 +1658,8 @@
     "specialist_subjects": [
       "Croatian geography",
       "Flashman novels by GM Fraser",
-      "life and films of Powell",
-      "Pressburger and the life and career of Winston Churchill"
+      "life and films of Powell and Pressburger",
+      "the life and career of Winston Churchill"
     ]
   },
   {
@@ -3287,8 +3286,8 @@
       "the life and work of Antoni Gaudi",
       "British history 1815-1914",
       "the Pliocene and Galactic Milieu novels of Julian May",
-      "the films of Powell",
-      "Pressburger and the life and reign of Henry VI"
+      "the films of Powell and Pressburger",
+      "the life and reign of Henry VI"
     ]
   },
   {
@@ -4382,8 +4381,7 @@
       "alchemy",
       "the life and music of Tom Lehrer",
       "the Diggers",
-      "whales",
-      "dolphins and porpoises",
+      "whales, dolphins and porpoises",
       "the history of Azerbaijan 1917 - present day"
     ]
   },
@@ -7281,8 +7279,7 @@
     "source_field": "long_synopsis",
     "specialist_subjects": [
       "Red Dwarf",
-      "the British Overseas Terrority of St Helena",
-      "Ascension Island and Tristan da Cunha",
+      "the British Overseas Terrority of St Helena, Ascension Island and Tristan da Cunha",
       "the history of Kentucky",
       "Emperor Tiberius"
     ]
@@ -8950,9 +8947,8 @@
     "specialist_subjects": [
       "John Cleese",
       "the Alnwick Garden",
-      "Marvel's Avengers films and manatees",
-      "dugongs",
-      "sea cows"
+      "Marvel's Avengers films",
+      "manatees, dugongs and sea cows"
     ]
   },
   {
@@ -9316,8 +9312,8 @@
     "specialist_subjects": [
       "Vincent van Gogh’s paintings",
       "the Bill & Ted films",
-      "1990s drum",
-      "bass music and Julia Margaret Cameron"
+      "1990s drum and bass music",
+      "Julia Margaret Cameron"
     ]
   },
   {
@@ -11175,8 +11171,7 @@
     "specialist_subjects": [
       "the Welsh politician Aneurin Bevan",
       "the musicals of Stephen Sondheim",
-      "the classic television series Upstairs",
-      "Downstairs",
+      "the classic television series Upstairs, Downstairs",
       "Jigoro Kano and the origins of judo"
     ]
   },
@@ -11703,8 +11698,7 @@
     "specialist_subjects": [
       "the notorious gangster Al Capone",
       "winners of the Nobel Prize in Economics",
-      "the television series Auf Wiedersehen",
-      "Pet",
+      "the television series Auf Wiedersehen, Pet",
       "the Scottish poet Ivor Cutler"
     ]
   }
