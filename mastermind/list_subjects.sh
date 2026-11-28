@@ -1,1 +1,1 @@
-jq '[.[].specialist_subjects] | flatten | sort' mastermind/subjects.json
+jq '[.[].specialist_subjects] | flatten | sort | unique' mastermind/subjects.json
