@@ -1,0 +1,390 @@
+[
+  {
+    "series": "1972",
+    "series_pid": "m002zwdx",
+    "episode": "The Final",
+    "episode_pid": "m002zwdw",
+    "position": null,
+    "first_broadcast_date": "1972-12-26T22:40:00Z",
+    "raw_string": null,
+    "source_field": null,
+    "specialist_subjects": null
+  },
+  {
+    "series": "1973",
+    "series_pid": "m00359t8",
+    "episode": "The Final",
+    "episode_pid": "m00359t7",
+    "position": null,
+    "first_broadcast_date": "1973-12-27T20:00:00Z",
+    "raw_string": "The specialist subjects are legends of Britain, Byzantine art 500-1453, the life and music of Liszt and the geography of Spain.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "legends of Britain",
+      "Byzantine art 500-1453",
+      "the life and music of Liszt",
+      "the geography of Spain"
+    ]
+  },
+  {
+    "series": "1974",
+    "series_pid": "m0035mnk",
+    "episode": "Final",
+    "episode_pid": "m0035mnj",
+    "position": null,
+    "first_broadcast_date": "1974-12-23T20:30:00Z",
+    "raw_string": null,
+    "source_field": null,
+    "specialist_subjects": null
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 1",
+    "episode_pid": "m00304x2",
+    "position": 1,
+    "first_broadcast_date": "1977-08-30T20:30:00+01:00",
+    "raw_string": "Specialist subjects include the Alps, symphony orchestra instruments, children's literature and the Old Testament.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "the Alps",
+      "symphony orchestra instruments",
+      "children's literature",
+      "the Old Testament"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 2",
+    "episode_pid": "m0030g2m",
+    "position": 2,
+    "first_broadcast_date": "1977-09-06T20:30:00+01:00",
+    "raw_string": "Specialist subjects include PG Wodehouse, Vincent van Gogh, science fiction and John Buchan.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "PG Wodehouse",
+      "Vincent van Gogh",
+      "science fiction",
+      "John Buchan"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 3",
+    "episode_pid": "m0030r97",
+    "position": 3,
+    "first_broadcast_date": "1977-09-13T20:30:00+01:00",
+    "raw_string": "The specialist subjects are London history from Roman Times, Dorothy L Sayers, drama in Athens and ancient Egypt.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "London history from Roman Times",
+      "Dorothy L Sayers",
+      "drama in Athens",
+      "ancient Egypt"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 4",
+    "episode_pid": "m003115h",
+    "position": 4,
+    "first_broadcast_date": "1977-09-20T20:30:00+01:00",
+    "raw_string": "The specialist subjects are the life and works of Dante Gabriel Rossetti, the life of Sir Francis Drake, lady members of the House of Commons and British campaigns in North Africa in the Second World War.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the life and works of Dante Gabriel Rossetti",
+      "the life of Sir Francis Drake",
+      "lady members of the House of Commons",
+      "British campaigns in North Africa in the Second World War"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 5",
+    "episode_pid": "m0031c5g",
+    "position": 5,
+    "first_broadcast_date": "1977-09-27T20:30:00+01:00",
+    "raw_string": "The specialist subjects are the Spanish anarchist movement 1908-1975, the operas of Benjamin Britten, the history of the Royal Navy 1794-1805, and the 'Berry' novels of Dornford Yates.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the Spanish anarchist movement 1908-1975",
+      "the operas of Benjamin Britten",
+      "the history of the Royal Navy 1794-1805",
+      "the 'Berry' novels of Dornford Yates"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 6",
+    "episode_pid": "m0031n43",
+    "position": 6,
+    "first_broadcast_date": "1977-10-04T20:30:00+01:00",
+    "raw_string": "The specialist subjects are George Orwell, the history of costume from 1600, Rome and the Common Market.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "George Orwell",
+      "the history of costume from 1600",
+      "Rome",
+      "the Common Market"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 7",
+    "episode_pid": "m0031yml",
+    "position": 7,
+    "first_broadcast_date": "1977-10-11T20:30:00+01:00",
+    "raw_string": "The specialist subjects are World War II in Europe, the life and works of JRR Tolkien, the history of Singapore 1819-1969 and the life of Henry VI.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "World War II in Europe",
+      "the life and works of JRR Tolkien",
+      "the history of Singapore 1819-1969",
+      "the life of Henry VI"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 8",
+    "episode_pid": "m003284l",
+    "position": 8,
+    "first_broadcast_date": "1977-10-18T20:30:00+01:00",
+    "raw_string": "The specialist subjects are the Mahrattas and their wars 1657-1848, the Zulu War of 1879, Mary Queen of Scots and General Robert E Lee.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the Mahrattas and their wars 1657-1848",
+      "the Zulu War of 1879",
+      "Mary Queen of Scots",
+      "General Robert E Lee"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 9",
+    "episode_pid": "m0032lrc",
+    "position": 9,
+    "first_broadcast_date": "1977-10-25T20:30:00Z",
+    "raw_string": "The specialist subjects are Emperor Tiberius, the Vikings, Ralph Vaughan Williams and the life and travels of David Livingstone.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "Emperor Tiberius",
+      "the Vikings",
+      "Ralph Vaughan Williams",
+      "the life and travels of David Livingstone"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 10",
+    "episode_pid": "m0032wv2",
+    "position": 10,
+    "first_broadcast_date": "1977-11-01T20:30:00Z",
+    "raw_string": "The specialist subjects are Otto von Bismarck, Ernest Hemingway, myths  and legends of King Arthur, and the Church of England.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "Otto von Bismarck",
+      "Ernest Hemingway",
+      "myths and legends of King Arthur",
+      "the Church of England"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 11",
+    "episode_pid": "m003370q",
+    "position": 11,
+    "first_broadcast_date": "1977-11-08T20:30:00Z",
+    "raw_string": "The four contenders' specialist subjects are Zulu history 1816-1879, Stuart monarchs 1603-1714, the Salvation Army and Rupert Brooke.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "Zulu history 1816-1879",
+      "Stuart monarchs 1603-1714",
+      "the Salvation Army",
+      "Rupert Brooke"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 12",
+    "episode_pid": "m0033k9c",
+    "position": 12,
+    "first_broadcast_date": "1977-11-15T20:30:00Z",
+    "raw_string": "The specialist subjects are Captain Bligh, King Richard III, Shakespeare's English Kings and George Stephenson.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "Captain Bligh",
+      "King Richard III",
+      "Shakespeare's English Kings",
+      "George Stephenson"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 13",
+    "episode_pid": "m0033vgg",
+    "position": 13,
+    "first_broadcast_date": "1977-11-22T20:30:00Z",
+    "raw_string": "The specialist subjects are the novels of Anthony Powell, the Byzantine Empire in the age of Justinian, the life and works of Giuseppe Verdi and WE Gladstone.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the novels of Anthony Powell",
+      "the Byzantine Empire in the age of Justinian",
+      "the life and works of Giuseppe Verdi",
+      "WE Gladstone"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 14",
+    "episode_pid": "m00343sq",
+    "position": 14,
+    "first_broadcast_date": "1977-11-29T20:30:00Z",
+    "raw_string": "The specialist subjects are venomous reptiles, the history of the Liberal Party since 1877, France in the 17th century and Tolkien's fiction.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "venomous reptiles",
+      "the history of the Liberal Party since 1877",
+      "France in the 17th century",
+      "Tolkien's fiction"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 15",
+    "episode_pid": "m0034fpj",
+    "position": 15,
+    "first_broadcast_date": "1977-12-06T20:30:00Z",
+    "raw_string": "The specialist subjects are British politics 1900-1918, the operas of Gilbert and Sullivan, the Indian tribes of North America 1550-1900 and the political history of China since 1911.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "British politics 1900-1918",
+      "the operas of Gilbert and Sullivan",
+      "the Indian tribes of North America 1550-1900",
+      "the political history of China since 1911"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "Episode 16",
+    "episode_pid": "m0034qq5",
+    "position": 16,
+    "first_broadcast_date": "1977-12-13T20:30:00Z",
+    "raw_string": "The specialist subjects are English poetry of WWI, the Glorious Revolution, the Allied armies in Italy in WWII and the history of linguistics in the 19th and 20th centuries.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "English poetry of WWI",
+      "the Glorious Revolution",
+      "the Allied armies in Italy in WWII",
+      "the history of linguistics in the 19th and 20th centuries"
+    ]
+  },
+  {
+    "series": "1977",
+    "series_pid": "m00304x3",
+    "episode": "The Final",
+    "episode_pid": "m0034qq7",
+    "position": 17,
+    "first_broadcast_date": "1977-12-20T20:25:00Z",
+    "raw_string": "The specialist subjects are the life of Francis Drake, the Roman Revolution 60BC to AD14, Stuart Kings and Queens 1603-1714 and children's literature.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the life of Francis Drake",
+      "the Roman Revolution 60BC to AD14",
+      "Stuart Kings",
+      "Queens 1603-1714 and children's literature"
+    ]
+  },
+  {
+    "series": "1980",
+    "series_pid": "b00d0cg1",
+    "episode": "The Final",
+    "episode_pid": "b00csjxf",
+    "position": 17,
+    "first_broadcast_date": "1980-12-21T20:45:00Z",
+    "raw_string": "Contenders and specialist subjects: Fred Housego - Tower of London; John Keogh - House of Godwin, 1016-66; Samuel Mortimer - Life and works of Joseph Haydn; Ingram Wilcox - The Crusades 1095-1192.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "Tower of London",
+      "House of Godwin, 1016-66",
+      "Life and works of Joseph Haydn",
+      "The Crusades 1095-1192"
+    ]
+  },
+  {
+    "series": "1990",
+    "series_pid": "p00b1qv5",
+    "episode": "Episode 8",
+    "episode_pid": "p00b68v2",
+    "position": 8,
+    "first_broadcast_date": "1990-03-04T20:40:00Z",
+    "raw_string": "Topics include the life of Arthur Ransome and his 'Swallows and Amazons' books, continental Europe, Gainsborough, and Verdi.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the life of Arthur Ransome and his 'Swallows and Amazons' books",
+      "continental Europe",
+      "Gainsborough",
+      "Verdi"
+    ]
+  },
+  {
+    "series": "1990",
+    "series_pid": "p00b1qv5",
+    "episode": "Episode 14",
+    "episode_pid": "p00b68sg",
+    "position": 14,
+    "first_broadcast_date": "1990-04-15T20:40:00+01:00",
+    "raw_string": "The specialist subjects in this episode are the life and works of Henry Williamson, the history of the Labour party, the works of John Constable, and Russian history from 1861 to 1917.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "the life and works of Henry Williamson",
+      "the history of the Labour party",
+      "the works of John Constable",
+      "Russian history from 1861 to 1917"
+    ]
+  },
+  {
+    "series": "1992",
+    "series_pid": "p00b1qtn",
+    "episode": "Episode 2",
+    "episode_pid": "p00b68t8",
+    "position": 2,
+    "first_broadcast_date": "1992-02-23T21:55:00Z",
+    "raw_string": "The contenders' specialist subjects are Pieter Bruegel the Elder, British freshwater fish, the flute, and Soviet Russian literature from 1917 to 1977.",
+    "source_field": "long_synopsis",
+    "specialist_subjects": [
+      "Pieter Bruegel the Elder",
+      "British freshwater fish",
+      "the flute",
+      "Soviet Russian literature from 1917 to 1977"
+    ]
+  },
+  {
+    "series": "1992",
+    "series_pid": "p00b1qtn",
+    "episode": "Episode 7",
+    "episode_pid": "p00b68xd",
+    "position": 7,
+    "first_broadcast_date": "1992-03-29T22:20:00+01:00",
+    "raw_string": "Magnus Magnusson presents from The King's School in Worcester as the contestants are quizzed on subjects including the history of cycling and surrealist art between the wars.",
+    "source_field": "medium_synopsis",
+    "specialist_subjects": [
+      "the history of cycling",
+      "surrealist art between the wars"
+    ]
+  }
+]
